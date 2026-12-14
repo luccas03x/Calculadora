@@ -2,7 +2,7 @@
 <p align="center"><i>Calculadora com interface gráfica em Python (Tkinter), com parênteses, potência e raiz quadrada</i></p>
 
 <p align="center">
-  <img src="img/web.png" alt="Versão web da calculadora mostrando a conta 12×(3+4) = 84" width="360">
+  <img src="img/web.png" alt="Versão web da calculadora: as contas 12×(3+4) = 84 e 2^10+√(81) = 1033, e uma raiz quadrada sendo digitada" width="100%">
 </p>
 
 <p align="center">
