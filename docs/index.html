@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Calculadora</title>
+  <meta name="description" content="Calculadora com parênteses, potência e raiz quadrada. Versão web do projeto em Python.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23ff9500'/%3E%3Cpath d='M9 16h14M16 9v14' stroke='%230e0e0e' stroke-width='3.4' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <div class="calculadora" role="application" aria-label="Calculadora">
+      <div class="visor">
+        <div class="conta" id="conta" aria-live="polite"></div>
+        <div class="atual" id="visor" aria-live="polite">0</div>
+      </div>
+
+      <div class="teclas">
+        <button class="op" data-tecla="C" title="Limpar (Esc)">C</button>
+        <button class="op" data-tecla="⌫" title="Apagar (Backspace)" aria-label="Apagar">⌫</button>
+        <button class="op" data-tecla="(">(</button>
+        <button class="op" data-tecla=")">)</button>
+
+        <button class="op" data-tecla="√" title="Raiz quadrada (R)" aria-label="Raiz quadrada">√</button>
+        <button class="op" data-tecla="^" title="Potência (^)" aria-label="Potência">x<sup>n</sup></button>
+        <button class="op" data-tecla="÷" title="Dividir (/)" aria-label="Dividir">÷</button>
+        <button class="op" data-tecla="×" title="Multiplicar (*)" aria-label="Multiplicar">×</button>
+
+        <button data-tecla="7">7</button>
+        <button data-tecla="8">8</button>
+        <button data-tecla="9">9</button>
+        <button class="op" data-tecla="−" title="Subtrair (-)" aria-label="Subtrair">−</button>
+
+        <button data-tecla="4">4</button>
+        <button data-tecla="5">5</button>
+        <button data-tecla="6">6</button>
+        <button class="op" data-tecla="+" title="Somar (+)" aria-label="Somar">+</button>
+
+        <button data-tecla="1">1</button>
+        <button data-tecla="2">2</button>
+        <button data-tecla="3">3</button>
+        <button class="igual" data-tecla="=" title="Calcular (Enter)">=</button>
+
+        <button class="zero" data-tecla="0">0</button>
+        <button data-tecla=".">.</button>
+      </div>
+    </div>
+
+    <p class="dica">Dá para usar o teclado: números, <kbd>+</kbd> <kbd>-</kbd> <kbd>*</kbd> <kbd>/</kbd> <kbd>^</kbd>, <kbd>R</kbd> para raiz, <kbd>Enter</kbd> e <kbd>Esc</kbd>.</p>
+  </main>
+
+  <footer>
+    Versão web da calculadora em Python ·
+    <a href="https://github.com/luccas03x/Calculadora">código no GitHub</a>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
