@@ -131,7 +131,3 @@ Estes eram os problemas da primeira versão e o que eu fiz com cada um:
 - **Repositório pesado.** O repositório tinha a pasta do ambiente virtual (`venv_calc/`, com o pip inteiro) e as pastas geradas pelo PyInstaller (`build/` e `dist/`, com um executável de 12 MB que só roda no Linux). Tirei tudo e criei um `.gitignore`.
 - **README com instruções erradas.** O README mandava rodar `python.main.py`, que não existe, e instalar um `requirements.txt`, que também não existia. Ele também dizia que a calculadora fazia as contas "de forma linear", mas o `eval()` já respeitava a ordem das operações.
 - **Sem testes.** Separei a lógica de cálculo da interface e escrevi testes automatizados para ela.
-
-## 👥 Créditos
-
-A primeira versão da calculadora foi feita por [Vinicius (ViniViscas)](https://github.com/ViniViscas/Calculadora). A revisão do código, os testes, a versão web e este README são meus.
