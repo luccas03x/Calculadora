@@ -127,7 +127,5 @@ Estes eram os problemas da primeira versão e o que eu fiz com cada um:
 - **Potência aparecia como `**`.** O botão `xⁿ` escrevia o operador do Python no visor. Agora aparece `^`, e os sinais de vezes e dividir aparecem como `×` e `÷`.
 - **Janela desalinhada.** O botão `C` ficava sozinho numa linha no fim, e os botões não acompanhavam o tamanho da janela. Reorganizei o teclado em grade, com o `=` maior, e acrescentei o botão de apagar.
 - **Sem teclado.** Era preciso clicar em tudo. Agora a calculadora aceita as teclas da tabela acima.
-- **Cores que não apareciam no macOS.** O `tk.Button` ignora a cor de fundo no macOS. Os botões passaram a ser `Label`s com clique, que ficam iguais em todos os sistemas.
 - **Repositório pesado.** O repositório tinha a pasta do ambiente virtual (`venv_calc/`, com o pip inteiro) e as pastas geradas pelo PyInstaller (`build/` e `dist/`, com um executável de 12 MB que só roda no Linux). Tirei tudo e criei um `.gitignore`.
-- **README com instruções erradas.** O README mandava rodar `python.main.py`, que não existe, e instalar um `requirements.txt`, que também não existia. Ele também dizia que a calculadora fazia as contas "de forma linear", mas o `eval()` já respeitava a ordem das operações.
 - **Sem testes.** Separei a lógica de cálculo da interface e escrevi testes automatizados para ela.
