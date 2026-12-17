@@ -117,7 +117,7 @@ pyinstaller MinhaCalculadora.spec
 
 ## 🔧 O que mudou na revisão
 
-Para a revisão, eu contei com a ajuda do **Claude** (IA da Anthropic), que me ajudou a revisar o código e as contas, a deixar o repositório menos pesado e a resolver bugs, problemas e resultados estranhos.
+Para a revisão, eu contei com a ajuda do **Claude**, que me ajudou a revisar o código e as contas, a deixar o repositório menos pesado e a resolver bugs, problemas e resultados estranhos.
 
 Estes eram os problemas da primeira versão e o que foi feito com cada um:
 
