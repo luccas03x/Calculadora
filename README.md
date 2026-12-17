@@ -117,7 +117,9 @@ pyinstaller MinhaCalculadora.spec
 
 ## 🔧 O que mudou na revisão
 
-Estes eram os problemas da primeira versão e o que eu fiz com cada um:
+Para a revisão, eu contei com a ajuda do **Claude** (IA da Anthropic), que me ajudou a revisar o código e as contas, a deixar o repositório menos pesado e a resolver bugs, problemas e resultados estranhos.
+
+Estes eram os problemas da primeira versão e o que foi feito com cada um:
 
 - **O cálculo usava `eval()`.** O `eval()` executa como código Python qualquer coisa que estiver no visor. Numa calculadora dá certo para contas, mas é uma prática perigosa. Troquei por um avaliador próprio, que lê a expressão símbolo por símbolo e respeita a ordem das operações (parênteses e raiz, potência, multiplicação e divisão, soma e subtração).
 - **Raiz quadrada incompleta.** Ela só funcionava com um número sozinho no visor; com uma conta, dava erro. Agora ela calcula a raiz da conta inteira, ou abre `√(` para usar no meio de uma expressão.
