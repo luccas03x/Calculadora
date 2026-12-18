@@ -28,19 +28,7 @@ Em cima do resultado, em cinza, fica a conta que foi feita, para conferir o que 
 
 > ⚠️ **Projeto de 2025, revisado em 2026.** Na versão entregue no A3, a raiz quadrada só funcionava com um número sozinho no visor, alguns erros travavam o visor e o cálculo usava `eval()`, que executa qualquer código digitado. Na revisão, eu reescrevi a lógica de cálculo, corrigi esses problemas, organizei o repositório e fiz a versão web. A versão original continua no histórico de commits.
 
-## 🖥️ Versão original e versão web
-
-O programa é feito em **Python com Tkinter**, que abre uma janela no computador. Esse tipo de programa não roda no navegador, então não dava para publicá-lo no GitHub Pages.
-
-Por isso eu fiz uma **versão web** (pasta `docs/`) com as mesmas funções, em HTML, CSS e JavaScript. A lógica de cálculo é a mesma do Python, passada para JavaScript: as duas versões dão os mesmos resultados e tratam os mesmos erros.
-
-<p align="center">
-  <img src="img/original.png" alt="Janela do programa em Python mostrando a conta 2^10+√(81) = 1033" width="300">
-  <br>
-  <sub>O programa em Python (Tkinter)</sub>
-</p>
-
-### ⌨️ Atalhos de teclado
+## ⌨️ Atalhos de teclado
 
 Funcionam nas duas versões.
 
@@ -84,11 +72,23 @@ Calculadora/
 └── img/                   # imagens do README
 ```
 
+## 🌐 Versão web
+
+O programa é feito em **Python com Tkinter**, que abre uma janela no computador. Esse tipo de programa não roda no navegador, então não dava para publicá-lo no GitHub Pages.
+
+Por isso eu fiz uma **versão web** (pasta `docs/`) com as mesmas funções, em HTML, CSS e JavaScript. A lógica de cálculo é a mesma do Python, passada para JavaScript: as duas versões dão os mesmos resultados e tratam os mesmos erros.
+
+É só abrir o [link do site](https://luccas03x.github.io/Calculadora/). Para rodar localmente, basta abrir o `docs/index.html` no navegador.
+
+<p align="center">
+  <img src="img/original.png" alt="Janela do programa em Python mostrando a conta 2^10+√(81) = 1033" width="300">
+  <br>
+  <sub>O programa em Python (Tkinter)</sub>
+</p>
+
 ## ▶️ Como executar
 
-**Versão web:** é só abrir o [link do site](https://luccas03x.github.io/Calculadora/). Para rodar localmente, basta abrir o `docs/index.html` no navegador.
-
-**Programa em Python:** não precisa instalar nenhuma biblioteca, só o Python.
+O programa em Python não precisa de nenhuma biblioteca, só do Python.
 
 1. Instale o **Python 3.8 ou superior**. No Linux, o Tkinter pode precisar ser instalado à parte (no Ubuntu: `sudo apt install python3-tk`).
 2. Clone o repositório e entre na pasta:
